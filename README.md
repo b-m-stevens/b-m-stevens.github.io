@@ -15,3 +15,6 @@ The directory is organized into the following appendices:
 ## Appendix C: STATISTICAL MODEL R CODE
 - [1,400 ft. Analysis R Code](StatisticalModelRCode/1400ftAnalysis.R)
 - [250 ft. Analysis R Code](StatisticalModelRCode/250ftAnalysis.R)
+- [Combined Land Use and Speed Limit Graphs R Code](StatisticalModelRCode/CombinedGraphs.R)
+- [1,400 ft. Nomograph R Code](StatisticalModelRCode/Nomograph1400.R)
+- [250 ft. Nomograph R Code](StatisticalModelRCode/Nomograph250.R)
